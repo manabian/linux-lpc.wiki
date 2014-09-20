@@ -1,7 +1,7 @@
 ```
    clock                         enable_cnt  prepare_cnt        rate   accuracy
 --------------------------------------------------------------------------------
- irc                                      1            1    12000000          0
+ irc                                      2            2    12000000          0
     base_cgu_out1_clk                     0            0    12000000          0
     base_cgu_out0_clk                     0            0    12000000          0
     base_audio_clk                        0            0    12000000          0
@@ -22,10 +22,10 @@
        apb3_dac                           0            0    12000000          0
        apb3_i2c1                          0            0    12000000          0
        apb3_bus                           0            0    12000000          0
-    base_apb1_clk                         0            0    12000000          0
+    base_apb1_clk                         1            1    12000000          0
        apb1_can1                          0            0    12000000          0
        apb1_i2s                           0            0    12000000          0
-       apb1_i2c0                          0            0    12000000          0
+       apb1_i2c0                          1            1    12000000          0
        apb1_motorcon_pwm                  0            0    12000000          0
        apb1_bus                           0            0    12000000          0
     base_phy_tx_clk                       0            0    12000000          0
@@ -47,9 +47,11 @@
     idiva                                 0            0    12000000          0
     pll0audio                             0            0    12000000          0
  gp_clkin                                 0            0           0          0
- enet_tx_clk                              0            0           0          0
+ enet_tx_clk                              0            0    25000000          0
  enet_rx_clk                              0            0           0          0
- xtal32                                   0            0       32768          0
+ xtal32                                   1            1       32768          0
+    32khz_clk                             1            1       32768          0
+       1khz_clk                           1            1        1024          0
  xtal                                     1            1    12000000          0
     osc                                   1            1    12000000          0
        pll1                               2            2   144000000          0
@@ -61,7 +63,7 @@
              apb0_uart1                   0            0   144000000          0
           base_uart0_clk                  1            1   144000000          0
              apb0_uart0                   1            1   144000000          0
-          base_m4_clk                     5            5   144000000          0
+          base_m4_clk                     7            7   144000000          0
              m4_qei                       0            0   144000000          0
              m4_ssp1                      0            0   144000000          0
              m4_timer3                    0            0   144000000          0
@@ -90,13 +92,13 @@
              m4_sdio                      1            1   144000000          0
              m4_emc                       0            0   144000000          0
              m4_usb0                      0            0   144000000          0
-             m4_ethernet                  0            0   144000000          0
+             m4_ethernet                  1            1   144000000          0
              m4_lcd                       0            0   144000000          0
              m4_gpio                      1            1   144000000          0
              m4_spifi                     0            0   144000000          0
-             m4_bus                       0            0   144000000          0
+             m4_bus                       1            1   144000000          0
           idivc                           0            0    48000000          0
-       pll0usb                            0            0    12000000          0
-          base_usb0_clk                   0            0    12000000          0
-             usb0                         0            0    12000000          0
+       pll0usb                            0            0   480000000          0
+          base_usb0_clk                   0            0   480000000          0
+             usb0                         0            0   480000000          0
 ```
