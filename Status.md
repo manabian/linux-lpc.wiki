@@ -1,0 +1,36 @@
+# Status
+The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
+
+#LPC18XX/43XX peripheral drivers
+
+| Peripheral  |   Status   |Driver             | Notes                                |
+| :---------- |:----------:|:-----------------:| :------------------------------------|
+| CREG        |   OK       |lpc1850-creg       | Supported by standard syscon driver. |
+| CGU         |  WIP       |lpc1850-cgu        | Clock driver. Mostly done. |
+| CCU         |  WIP       |lpc1850-ccu        | Clock driver. Needs more work. |
+| RGU         |  WIP       |lpc1850-rgu        | Reset driver. Needs testing.
+| SCU         |  Mostly    |lpc1850-scu        | Pinctrl driver. Mostly done. |
+| GPIO        |  Done      |lpc1850-gpio       | GPIO part done. GPIO interupts unsupported|
+| GPDMA       |    ?       |pl080              | Need DT bindings and DMA mux support. |
+| SD/MMC      |   OK       |dw-mshc            | DesignWare SD/MMC. Seems to work. |
+| EMC         |Not started |-                  | ARM PLC172. Needs driver. |
+| SPIFI       |Not started |-                  | Should use kernel SPI NOR framework.|
+| USB0 OTG    |  WIP       |lpc1850-ehci       | EHCI. Driver written but crashes on probe. |
+| USB1        |  WIP       |lpc1850-ehci?      | EHCI. Should be support by driver above. |
+| USB phy     |  WIP       |lpc1850-usb-otg-phy| Should work. Not properly tested. |
+| Ethernet    |   OK       |lpc1850-dwmac      | DesignWare GMAC. Glue code written and seems to work. |
+| LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
+| Timer       |  Done      |lpc3250-timer      | Clocksource driver seems to work. |
+| PWM         |    ?       |?                  | Driver for LPC32xx should work. |
+| RTC         |  WIP       |lpc1788-rtc        | Seems to work. |
+| WWDT        |  WIP       |?                  | Driver should be rewritten to new WDT framework.
+| USART       |   OK       |ns16550a           | Standard 16550 USART |
+| SSP         |   OK       |pl022              | Not really tested. Dev board doesn't have SPI devices. |
+| I2S         |Not started |-                  | LPC32xx driver might be useable. |
+| CAN         | Not tested |c_can              | Should be support by CAN_C driver. Untested.|
+| I2C         |   OK       |lpc1788-i2c        | Seems to work. |
+
+Peripherals not in the table above are not a priority at this time. 
+
+#Upstreaming
+First part of upstream code will only boot into console. But before the submission clk/clocksource drivers need DT bindings documentation. CCU coded needs to cleaned up and proper clk names decided on.
