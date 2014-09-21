@@ -16,18 +16,18 @@
     base_adchs_clk                        0            0    12000000          0
     base_lcd_clk                          0            0    12000000          0
     base_apb3_clk                         0            0    12000000          0
-       apb3_can0                          0            0    12000000          0
-       apb3_adc1                          0            0    12000000          0
-       apb3_adc0                          0            0    12000000          0
-       apb3_dac                           0            0    12000000          0
-       apb3_i2c1                          0            0    12000000          0
        apb3_bus                           0            0    12000000          0
+          apb3_can0                       0            0    12000000          0
+          apb3_adc1                       0            0    12000000          0
+          apb3_adc0                       0            0    12000000          0
+          apb3_dac                        0            0    12000000          0
+          apb3_i2c1                       0            0    12000000          0
     base_apb1_clk                         1            1    12000000          0
-       apb1_can1                          0            0    12000000          0
-       apb1_i2s                           0            0    12000000          0
-       apb1_i2c0                          1            1    12000000          0
-       apb1_motorcon_pwm                  0            0    12000000          0
-       apb1_bus                           0            0    12000000          0
+       apb1_bus                           1            1    12000000          0
+          apb1_can1                       0            0    12000000          0
+          apb1_i2s                        0            0    12000000          0
+          apb1_i2c0                       1            1    12000000          0
+          apb1_motorcon_pwm               0            0    12000000          0
     base_phy_tx_clk                       0            0    12000000          0
     base_phy_rx_clk                       0            0    12000000          0
     base_spi_clk                          0            0    12000000          0
@@ -37,9 +37,9 @@
     base_usb1_clk                         0            0    12000000          0
        usb1                               0            0    12000000          0
     base_periph_clk                       0            0    12000000          0
-       periph_sgpio                       0            0    12000000          0
-       periph_core                        0            0    12000000          0
        periph_bus                         0            0    12000000          0
+          periph_sgpio                    0            0    12000000          0
+          periph_core                     0            0    12000000          0
     base_safe_clk                         0            0    12000000          0
     idive                                 0            0    12000000          0
     idivd                                 0            0    12000000          0
@@ -63,40 +63,40 @@
              apb0_uart1                   0            0   144000000          0
           base_uart0_clk                  1            1   144000000          0
              apb0_uart0                   1            1   144000000          0
-          base_m4_clk                     7            7   144000000          0
-             m4_qei                       0            0   144000000          0
-             m4_ssp1                      0            0   144000000          0
-             m4_timer3                    0            0   144000000          0
-             m4_timer2                    0            0   144000000          0
-             m4_uart3                     0            0   144000000          0
-             m4_uart2                     0            0   144000000          0
-             m4_ritimer                   0            0   144000000          0
-             m4_creg                      0            0   144000000          0
-             m4_scu                       1            1   144000000          0
-             m4_timer1                    1            1   144000000          0
-             m4_timer0                    1            1   144000000          0
-             m4_ssp0                      0            0   144000000          0
-             m4_uart1                     0            0   144000000          0
-             m4_uart0                     0            0   144000000          0
-             m4_wwdt                      0            0   144000000          0
-             m4_eeprom                    0            0   144000000          0
-             m4_adchs                     0            0   144000000          0
-             m4_m0app                     0            0   144000000          0
-             m4_flashb                    0            0   144000000          0
-             m4_flasha                    0            0   144000000          0
-             m4_emcdiv                    0            0   144000000          0
-             m4_usb1                      0            0   144000000          0
-             m4_sct                       0            0   144000000          0
-             m4_m4core                    0            0   144000000          0
-             m4_dma                       0            0   144000000          0
-             m4_sdio                      1            1   144000000          0
-             m4_emc                       0            0   144000000          0
-             m4_usb0                      0            0   144000000          0
-             m4_ethernet                  1            1   144000000          0
-             m4_lcd                       0            0   144000000          0
-             m4_gpio                      1            1   144000000          0
-             m4_spifi                     0            0   144000000          0
-             m4_bus                       1            1   144000000          0
+          base_cpu_clk                    1            1   144000000          0
+             cpu_bus                      7            7   144000000          0
+                cpu_qei                   0            0   144000000          0
+                cpu_ssp1                  0            0   144000000          0
+                cpu_timer3                0            0   144000000          0
+                cpu_timer2                0            0   144000000          0
+                cpu_uart3                 0            0   144000000          0
+                cpu_uart2                 0            0   144000000          0
+                cpu_ritimer               0            0   144000000          0
+                cpu_creg                  0            0   144000000          0
+                cpu_scu                   1            1   144000000          0
+                cpu_timer1                1            1   144000000          0
+                cpu_timer0                1            1   144000000          0
+                cpu_ssp0                  0            0   144000000          0
+                cpu_uart1                 0            0   144000000          0
+                cpu_uart0                 0            0   144000000          0
+                cpu_wwdt                  0            0   144000000          0
+                cpu_eeprom                0            0   144000000          0
+                cpu_adchs                 0            0   144000000          0
+                cpu_m0app                 0            0   144000000          0
+                cpu_flashb                0            0   144000000          0
+                cpu_flasha                0            0   144000000          0
+                cpu_emcdiv                0            0   144000000          0
+                cpu_usb1                  0            0   144000000          0
+                cpu_sct                   0            0   144000000          0
+                cpu_core                  0            0   144000000          0
+                cpu_dma                   0            0   144000000          0
+                cpu_sdio                  1            1   144000000          0
+                cpu_emc                   0            0   144000000          0
+                cpu_usb0                  0            0   144000000          0
+                cpu_ethernet              1            1   144000000          0
+                cpu_lcd                   0            0   144000000          0
+                cpu_gpio                  1            1   144000000          0
+                cpu_spifi                 0            0   144000000          0
           idivc                           0            0    48000000          0
        pll0usb                            0            0   480000000          0
           base_usb0_clk                   0            0   480000000          0
