@@ -13,7 +13,7 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | GPIO        |  Done      |lpc1850-gpio       | GPIO part done. GPIO interupts unsupported|
 | GPDMA       |    ?       |pl080              | Need DT bindings and DMA mux support. |
 | SD/MMC      |   OK       |dw-mshc            | DesignWare SD/MMC. Seems to work. |
-| EMC         |Not started |-                  | ARM PLC172. Needs driver. |
+| EMC         |  WIP       |pl172              | ARM PLC172. Seems to work. Only static chips supported. |
 | SPIFI       |Not started |-                  | Should use kernel SPI NOR framework.|
 | USB0 OTG    |  WIP       |lpc1850-ehci       | EHCI. Driver written but crashes on probe. |
 | USB1        |  WIP       |lpc1850-ehci?      | EHCI. Should be support by driver above. |
