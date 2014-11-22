@@ -5,20 +5,20 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 
 | Peripheral  |   Status   |Driver             | Notes                                |
 | :---------- |:----------:|:-----------------:| :------------------------------------|
-| CREG        |   OK       |lpc1850-creg       | Supported by standard syscon driver. |
-| CGU         |  WIP       |lpc1850-cgu        | Clock driver. Mostly done. |
-| CCU         |  WIP       |lpc1850-ccu        | Clock driver. Needs more work. |
-| RGU         |  WIP       |lpc1850-rgu        | Reset driver. Needs testing.
-| SCU         |  Mostly    |lpc1850-scu        | Pinctrl driver. Mostly done. |
+| CREG        |  Done      |lpc1850-creg       | Supported by standard syscon driver. |
+| CGU         |  Done      |lpc1850-cgu        | Clock driver for Clock Genereation Unit. |
+| CCU         |  Done      |lpc1850-ccu        | Clock driver for Clock Control Unit. |
+| RGU         |  WIP       |lpc1850-rgu        | Reset driver. Needs testing.|
+| SCU         |  Done      |lpc1850-scu        | Pinctrl driver for System Control Unit. |
 | GPIO        |  Done      |lpc1850-gpio       | GPIO part done. GPIO interupts unsupported|
 | GPDMA       |    ?       |pl080              | Need DT bindings and DMA mux support. |
-| SD/MMC      |   OK       |dw-mshc            | DesignWare SD/MMC. Seems to work. |
-| EMC         |  WIP       |pl172              | ARM PLC172. Seems to work. Only static chips supported. |
-| SPIFI       |Not started |-                  | Should use kernel SPI NOR framework.|
+| SD/MMC      |   OK       |dw-mshc            | DesignWare SD/MMC. Has some issues. |
+| EMC         | Done       |pl172              | ARM PLC172. Seems to work. Only static CS supported. |
+| SPIFI       | Started    |lpc1773-spifi      | Work in progress.|
 | USB0 OTG    |  WIP       |lpc1850-ehci       | EHCI. Driver written but crashes on probe. |
 | USB1        |  WIP       |lpc1850-ehci?      | EHCI. Should be support by driver above. |
 | USB phy     |  WIP       |lpc1850-usb-otg-phy| Should work. Not properly tested. |
-| Ethernet    |   OK       |lpc1850-dwmac      | DesignWare GMAC. Glue code written and seems to work. |
+| Ethernet    |  Done      |lpc1850-dwmac      | DesignWare GMAC. Glue code written and seems to work. |
 | LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
 | Timer       |  Done      |lpc3250-timer      | Clocksource driver seems to work. |
 | PWM         |    ?       |?                  | Driver for LPC32xx should work. |
@@ -33,4 +33,4 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 Peripherals not in the table above are not a priority at this time. 
 
 #Upstreaming
-First part of upstream code will only boot into console. But before the submission clk/clocksource drivers need DT bindings documentation. CCU coded needs to cleaned up and proper clk names decided on.
+First part of upstream code will only boot into console. 
