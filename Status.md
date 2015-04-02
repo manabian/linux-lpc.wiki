@@ -33,4 +33,10 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 Peripherals not in the table above are not a priority at this time. 
 
 #Upstreaming
-First part of upstream code will only boot into console. 
+First part of upstream code will only boot into console.
+
+##Log
+2015-04-01 [PATCH 0/6] Add support for NXP LPC18xx family
+    http://marc.info/?l=linux-arm-kernel&m=142792344110733&w=2
+2015-04-02 [PATCH 0/6] Clk drivers for NXP LPC18xx family
+    http://marc.info/?l=linux-arm-kernel&m=142800699801335&w=2
