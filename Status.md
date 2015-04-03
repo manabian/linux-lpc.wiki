@@ -38,3 +38,4 @@ First part of upstream code will only boot into console.
 ##Log
 * 2015-04-01 [PATCH 0/6] Add support for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=142792344110733&w=2
 * 2015-04-02 [PATCH 0/6] Clk drivers for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=142800699801335&w=2
+* 2015-04-03 [PATCH 0/6] pinctrl and gpio drivers for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=142809603923716&w=2
