@@ -8,20 +8,20 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | CREG        |  Done      |lpc1850-creg       | Supported by standard syscon driver. |
 | CGU         |  Done      |lpc1850-cgu        | Clock driver for Clock Genereation Unit. |
 | CCU         |  Done      |lpc1850-ccu        | Clock driver for Clock Control Unit. |
-| RGU         |  WIP       |lpc1850-rgu        | Reset driver. Needs testing.|
+| RGU         |  Done      |lpc1850-rgu        | Reset driver. |
 | SCU         |  Done      |lpc1850-scu        | Pinctrl driver for System Control Unit. |
 | GPIO        |  Done      |lpc1850-gpio       | GPIO part done. GPIO interupts unsupported|
-| GPDMA       |    ?       |pl080              | Need DT bindings and DMA mux support. |
+| GPDMA       |  WIP       |pl080              | Need DT bindings and DMA mux support. |
 | SD/MMC      |   OK       |dw-mshc            | DesignWare SD/MMC. Has some issues. |
 | EMC         | Done       |pl172              | ARM PLC172. Seems to work. Only static CS supported. |
 | SPIFI       | Started    |lpc1773-spifi      | Work in progress.|
-| USB0 OTG    |  WIP       |lpc1850-ehci       | EHCI. Driver written but crashes on probe. |
-| USB1        |  WIP       |lpc1850-ehci?      | EHCI. Should be support by driver above. |
+| USB0 OTG    |  WIP       |generic-ehci       | Standard EHCI driver. Broken. |
+| USB1        |  WIP       |generic-ehci       | Standard EHCI driver. Broken. |
 | USB phy     |  WIP       |lpc1850-usb-otg-phy| Should work. Not properly tested. |
-| Ethernet    |  Done      |lpc1850-dwmac      | DesignWare GMAC. Glue code written and seems to work. |
+| Ethernet    |  Done      |lpc1850-dwmac      | DesignWare GMAC glue. |
 | LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
 | Timer       |  Done      |lpc3250-timer      | Clocksource driver seems to work. |
-| PWM         |    ?       |?                  | Driver for LPC32xx should work. |
+| PWM         |    ?       |?                  | Driver for LPC32xx should work(?). |
 | RTC         |  WIP       |lpc1788-rtc        | Seems to work. |
 | WWDT        |  WIP       |?                  | Driver should be rewritten to new WDT framework.
 | USART       |   OK       |ns16550a           | Standard 16550 USART |
