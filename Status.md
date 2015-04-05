@@ -22,14 +22,19 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
 | Timer       |  Done      |lpc3250-timer      | Clocksource driver seems to work. |
 | PWM         |    ?       |?                  | Driver for LPC32xx should work(?). |
-| RTC         |  WIP       |lpc1788-rtc        | Seems to work. |
+| RTC         |  Done      |lpc1788-rtc        | Seems to work. |
 | WWDT        |  WIP       |?                  | Driver should be rewritten to new WDT framework.
 | USART       |   OK       |ns16550a           | Standard 16550 USART |
 | SSP         |   OK       |pl022              | Not tested. Dev board doesn't have SPI devices. |
 | I2S         |Not started |-                  | LPC32xx driver might be useable. |
 | CAN         | Not tested |c_can              | Should be support by CAN_C driver. Untested.|
-| I2C         |   OK       |lpc1788-i2c        | Seems to work. |
+| I2C         |  Done      |lpc1788-i2c        | Seems to work. |
 | M0-core     |  WIP       |?                  | Worked on by 3rd-party.|
+| NAND        |Not started |?                  | Needs some glue code/DT?.|
+| ADC         |Not started |?                  | IIO driver.|
+| DAC         |Not started |?                  | IIO driver.|
+| EEPROM      |Not started |?                  | |
+| Flash       |Not started |?                  | MTD driver. |
 
 Peripherals not in the table above are not a priority at this time. 
 
