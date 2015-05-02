@@ -52,4 +52,4 @@ First part of upstream code will only boot into console.
 * 2015-04-27 [PATCH v2 0/4] Clk drivers for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=143017088804894&w=2
 * 2015-04-27 [PATCH v2 0/2] pinctrl for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=143017304205537&w=2
 * 2015-04-27 [PATCH 0/2] reset driver for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=143017407705816&w=2
-*2015-04-28 [PATCH 0/2] Add support for PL172 memory-controller: http://marc.info/?l=devicetree&m=143024189625522&w=2
+* 2015-04-28 [PATCH 0/2] Add support for PL172 memory-controller: http://marc.info/?l=devicetree&m=143024189625522&w=2
