@@ -19,7 +19,7 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | CREG        |  Done      |lpc1850-creg       | Supported by standard syscon driver. |
 | RGU         |  Done      |lpc1850-rgu        | Reset driver. |
 | SCU         |  Done      |lpc1850-scu        | Pinctrl driver for System Control Unit. |
-| GPIO        |  Done      |lpc1850-gpio       | GPIO part done. GPIO interupts unsupported|
+| GPIO        |  Done      |lpc1850-gpio       | GPIO driver.|
 | Timer       |  Done      |lpc3250-timer      | Clocksource driver seems to work. |
 | RTC         |  Done      |lpc1788-rtc        | Seems to work. |
 | I2C         |  Done      |lpc1788-i2c        | Seems to work. Needs clean up.|
@@ -30,8 +30,8 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | Ethernet    |  Done      |lpc1850-dwmac      | DesignWare GMAC glue. |
 | SD/MMC      |   OK       |dw-mshc            | DesignWare SD/MMC. Has some issues. |
 | SSP         |   OK       |pl022              | Not tested. Dev board doesn't have SPI devices. |
-| GPIO GRP INT| Started    |lpc1850-grp-int    | Work in progress.|
-| GPIO PIN INT| Started    |lpc1850-pin-int    | Work in progress.|
+| GPIO GRP INT| Started    |lpc1850-grp-int    | Work on irqchip in progress.|
+| GPIO PIN INT| Started    |lpc1850-pin-int    | Work on irqchip in progress.|
 | SPIFI       | Started    |lpc1773-spifi      | Work in progress.|
 | GPDMA       |  WIP       |pl080              | Need DT bindings and DMA mux support. |
 | USB0 OTG    |  WIP       |generic-ehci       | Standard EHCI driver. Broken. |
