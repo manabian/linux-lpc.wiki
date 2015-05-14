@@ -1,8 +1,19 @@
 # Status
 The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 
-#LPC18XX/43XX peripheral drivers
+##Upstreaming
+| What               |   Status   |Kernel             | Notes                                |
+| :----------------- |:----------:|:-----------------:| :------------------------------------|
+| Base + clocksource | Posted v4  |                   | |
+| clk (CGU and CCU)  | Posted v2  |                   | |
+| pinctrl (SCU)      | Accepted   | 4.2               | |
+| gpio               | Accepted   | 4.2               | |
+| reset (RGU)        | Accepted   | 4.2               | |
+| dwmac (Ethernet)   | Posted     |                   | |
+| pl172 mpmc (EMC)   | Posted     |                   | |
+| rtc                | Posted     |                   | |
 
+##LPC18xx/43xx peripheral drivers
 | Peripheral  |   Status   |Driver             | Notes                                |
 | :---------- |:----------:|:-----------------:| :------------------------------------|
 | CREG        |  Done      |lpc1850-creg       | Supported by standard syscon driver. |
@@ -24,7 +35,7 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | PWM         |    ?       |?                  | Driver for LPC32xx should work(?). |
 | RTC         |  Done      |lpc1788-rtc        | Seems to work. |
 | WWDT        |  WIP       |?                  | Driver should be rewritten to new WDT framework.
-| USART       |   OK       |ns16550a           | Standard 16550 USART |
+| USART       |  Done      |lpc1850-uart       | 8250 UART glue with RS485 support |
 | SSP         |   OK       |pl022              | Not tested. Dev board doesn't have SPI devices. |
 | I2S         |Not started |-                  | LPC32xx driver might be useable. |
 | CAN         | Not tested |c_can              | Should be support by CAN_C driver. Untested.|
@@ -38,14 +49,10 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 
 Peripherals not in the table above are not a priority at this time. 
 
-#Upstreaming
-First part of upstream code will only boot into console.
-
-##Log
+##Upstreaming Log
 * 2015-04-01 [PATCH 0/6] Add support for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=142792344110733&w=2
 * 2015-04-02 [PATCH 0/6] Clk drivers for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=142800699801335&w=2
 * 2015-04-03 [PATCH 0/6] pinctrl and gpio drivers for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=142809603923716&w=2
-
 
 
 * 2015-04-27 [PATCH v2 0/7] Add support for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=143016894704253&w=2
