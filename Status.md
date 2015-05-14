@@ -17,30 +17,32 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | Peripheral  |   Status   |Driver             | Notes                                |
 | :---------- |:----------:|:-----------------:| :------------------------------------|
 | CREG        |  Done      |lpc1850-creg       | Supported by standard syscon driver. |
-| CGU         |  Done      |lpc1850-cgu        | Clock driver for Clock Genereation Unit. |
-| CCU         |  Done      |lpc1850-ccu        | Clock driver for Clock Control Unit. |
 | RGU         |  Done      |lpc1850-rgu        | Reset driver. |
 | SCU         |  Done      |lpc1850-scu        | Pinctrl driver for System Control Unit. |
 | GPIO        |  Done      |lpc1850-gpio       | GPIO part done. GPIO interupts unsupported|
-| GPDMA       |  WIP       |pl080              | Need DT bindings and DMA mux support. |
+| Timer       |  Done      |lpc3250-timer      | Clocksource driver seems to work. |
+| RTC         |  Done      |lpc1788-rtc        | Seems to work. |
+| I2C         |  Done      |lpc1788-i2c        | Seems to work. Needs clean up.|
+| CGU         |  Done      |lpc1850-cgu        | Clock driver for Clock Genereation Unit. |
+| CCU         |  Done      |lpc1850-ccu        | Clock driver for Clock Control Unit. |
+| EMC         |  Done      |pl172              | ARM PLC172. Seems to work. Only static CS supported. |
+| USART       |  Done      |lpc1850-uart       | 8250 UART glue with RS485 support |
+| Ethernet    |  Done      |lpc1850-dwmac      | DesignWare GMAC glue. |
 | SD/MMC      |   OK       |dw-mshc            | DesignWare SD/MMC. Has some issues. |
-| EMC         | Done       |pl172              | ARM PLC172. Seems to work. Only static CS supported. |
+| SSP         |   OK       |pl022              | Not tested. Dev board doesn't have SPI devices. |
+| GPIO GRP INT| Started    |lpc1850-grp-int    | Work in progress.|
+| GPIO PIN INT| Started    |lpc1850-pin-int    | Work in progress.|
 | SPIFI       | Started    |lpc1773-spifi      | Work in progress.|
+| GPDMA       |  WIP       |pl080              | Need DT bindings and DMA mux support. |
 | USB0 OTG    |  WIP       |generic-ehci       | Standard EHCI driver. Broken. |
 | USB1        |  WIP       |generic-ehci       | Standard EHCI driver. Broken. |
 | USB phy     |  WIP       |lpc1850-usb-otg-phy| Should work. Not properly tested. |
-| Ethernet    |  Done      |lpc1850-dwmac      | DesignWare GMAC glue. |
 | LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
-| Timer       |  Done      |lpc3250-timer      | Clocksource driver seems to work. |
 | PWM         |    ?       |?                  | Driver for LPC32xx should work(?). |
-| RTC         |  Done      |lpc1788-rtc        | Seems to work. |
 | WWDT        |  WIP       |?                  | Driver should be rewritten to new WDT framework.
-| USART       |  Done      |lpc1850-uart       | 8250 UART glue with RS485 support |
-| SSP         |   OK       |pl022              | Not tested. Dev board doesn't have SPI devices. |
-| I2S         |Not started |-                  | LPC32xx driver might be useable. |
-| CAN         | Not tested |c_can              | Should be support by CAN_C driver. Untested.|
-| I2C         |  Done      |lpc1788-i2c        | Seems to work. |
 | M0-core     |  WIP       |?                  | Worked on by 3rd-party.|
+| I2S         |Not started |-                  | LPC32xx driver might be useable. |
+| CAN         |Not tested  |c_can              | Should be support by CAN_C driver. Untested.|
 | NAND        |Not started |?                  | Needs some glue code/DT?.|
 | ADC         |Not started |?                  | IIO driver.|
 | DAC         |Not started |?                  | IIO driver.|
