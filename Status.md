@@ -9,9 +9,9 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | pinctrl (SCU)      | Accepted   | 4.2               | |
 | gpio               | Accepted   | 4.2               | |
 | reset (RGU)        | Accepted   | 4.2               | |
-| dwmac (Ethernet)   | Posted     |                   | |
+| dwmac (Ethernet)   | Accepted   | 4.2               | |
 | pl172 mpmc (EMC)   | Posted     |                   | |
-| rtc                | Posted     |                   | |
+| rtc                | Posted v2  |                   | |
 
 ##LPC18xx/43xx peripheral drivers
 | Peripheral  |   Status   |Driver             | Notes                                |
