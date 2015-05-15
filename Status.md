@@ -4,7 +4,7 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 ##Upstreaming
 | What               |   Status   |Kernel             | Notes                                |
 | :----------------- |:----------:|:-----------------:| :------------------------------------|
-| Base + clocksource | Posted v4  |                   | |
+| Base + clocksource | Accepted   | 4.2               | |
 | clk (CGU and CCU)  | Posted v2  |                   | |
 | pinctrl (SCU)      | Accepted   | 4.2               | |
 | gpio               | Accepted   | 4.2               | |
