@@ -13,6 +13,7 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | pl172 mpmc (EMC)   | Posted     |                   | |
 | rtc                | Posted v2  |                   | |
 | uart               | Posted     |                   | |
+| usb otg phy        | Posted     |                   | |
 
 ##LPC18xx/43xx peripheral drivers
 | Peripheral  |   Status   |Driver             | Notes                                |
@@ -29,15 +30,15 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | EMC         |  Done      |pl172              | ARM PLC172. Seems to work. Only static CS supported. |
 | USART       |  Done      |lpc1850-uart       | 8250 UART glue with RS485 support |
 | Ethernet    |  Done      |lpc1850-dwmac      | DesignWare GMAC glue. |
+| USB OTG PHY |  Done      |lpc1850-usb-otg-phy| PHY driver. |
+| USB0 OTG    |   OK       |generic-ehci       | Standard EHCI driver. Broken. |
+| USB1        |   OK       |generic-ehci       | Standard EHCI driver. Broken. |
 | SD/MMC      |   OK       |dw-mshc            | DesignWare SD/MMC. Has some issues. |
 | SSP         |   OK       |pl022              | Not tested. Dev board doesn't have SPI devices. |
 | GPIO GRP INT| Started    |lpc1850-grp-int    | Work on irqchip in progress.|
 | GPIO PIN INT| Started    |lpc1850-pin-int    | Work on irqchip in progress.|
 | SPIFI       | Started    |lpc1773-spifi      | Work in progress.|
 | GPDMA       |  WIP       |pl080              | Need DT bindings and DMA mux support. https://www.marc.info/?l=devicetree&m=141050745127259&w=1|
-| USB0 OTG    |  WIP       |generic-ehci       | Standard EHCI driver. Broken. |
-| USB1        |  WIP       |generic-ehci       | Standard EHCI driver. Broken. |
-| USB phy     |  WIP       |lpc1850-usb-otg-phy| Should work. Not properly tested. |
 | LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
 | PWM         |    ?       |?                  | Driver for LPC32xx should work(?). |
 | WWDT        |  WIP       |?                  | Driver should be rewritten to new WDT framework.
