@@ -48,8 +48,8 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | NAND        |Not started |?                  | Needs some glue code/DT?.|
 | ADC         |Not started |?                  | IIO driver.|
 | DAC         |Not started |?                  | IIO driver.|
-| EEPROM      |Not started |?                  | |
-| Flash       |Not started |?                  | MTD driver. |
+| EEPROM      |Not started |?                  | Should use new EEPROM framework if it goes upstream.|
+| Flash       |Not started |?                  | MTD driver. Needs to use IAP in boot rom.|
 
 Peripherals not in the table above are not a priority at this time. 
 
