@@ -41,8 +41,8 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | GPDMA       |  WIP       |pl080              | Need DT bindings and DMA mux support. https://www.marc.info/?l=devicetree&m=141050745127259&w=1|
 | LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
 | PWM         |    ?       |?                  | Driver for LPC32xx should work(?). |
-| WWDT        |  WIP       |?                  | Driver should be rewritten to new WDT framework.
-| M0-core     |  WIP       |?                  | Worked on by 3rd-party.|
+| WWDT        |    ?       |?                  | Old driver should be rewritten to new WDT framework. |
+| M0-core     |    -       |?                  | Worked on by 3rd-party.|
 | I2S         |Not started |-                  | LPC32xx driver might be useable. |
 | CAN         |Not tested  |c_can              | Should be support by CAN_C driver. Untested.|
 | NAND        |Not started |?                  | Needs some glue code/DT?.|
