@@ -31,13 +31,13 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | USART       |  Done      |lpc1850-uart       | 8250 UART glue with RS485 support |
 | Ethernet    |  Done      |lpc1850-dwmac      | DesignWare GMAC glue. |
 | USB OTG PHY |  Done      |lpc1850-usb-otg-phy| PHY driver. |
+| SPIFI       |  Done      |lpc1773-spifi      | SPI-NOR driver for SPIFI.|
 | USB0 OTG    |   OK       |generic-ehci       | Standard EHCI driver. Broken. |
 | USB1        |   OK       |generic-ehci       | Standard EHCI driver. Broken. |
 | SD/MMC      |   OK       |dw-mshc            | DesignWare SD/MMC. Has some issues. |
 | SSP         |   OK       |pl022              | Not tested. Dev board doesn't have SPI devices. |
 | GPIO GRP INT| Started    |lpc1850-grp-int    | Work on irqchip in progress.|
 | GPIO PIN INT| Started    |lpc1850-pin-int    | Work on irqchip in progress.|
-| SPIFI       | Started    |lpc1773-spifi      | Work in progress.|
 | GPDMA       |  WIP       |pl080              | Need DT bindings and DMA mux support. https://www.marc.info/?l=devicetree&m=141050745127259&w=1|
 | LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
 | PWM         |    ?       |?                  | Driver for LPC32xx should work(?). |
