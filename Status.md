@@ -32,8 +32,8 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | Ethernet    |  Done      |lpc1850-dwmac      | DesignWare GMAC glue. |
 | USB OTG PHY |  Done      |lpc1850-usb-otg-phy| PHY driver. |
 | SPIFI       |  Done      |lpc1773-spifi      | SPI-NOR driver for SPIFI.|
-| USB0 OTG    |   OK       |generic-ehci       | Standard EHCI driver. Broken. |
-| USB1        |   OK       |generic-ehci       | Standard EHCI driver. Broken. |
+| USB0 OTG    |   OK       |generic-ehci       | Standard EHCI driver. |
+| USB1        |   OK       |generic-ehci       | Standard EHCI driver. |
 | SD/MMC      |   OK       |dw-mshc            | DesignWare SD/MMC. Has some issues. |
 | SSP         |   OK       |pl022              | Not tested. Dev board doesn't have SPI devices. |
 | GPIO GRP INT| Started    |lpc1850-grp-int    | Work on irqchip in progress.|
