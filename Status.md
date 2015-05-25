@@ -38,6 +38,7 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | SSP         |   OK       |pl022              | Not tested. Dev board doesn't have SPI devices. |
 | GPIO GRP INT| Started    |lpc1850-grp-int    | Work on irqchip in progress.|
 | GPIO PIN INT| Started    |lpc1850-pin-int    | Work on irqchip in progress.|
+| Flash       | Started    |lpc1857-flash      | MTD driver. Needs to use IAP in boot rom.|
 | GPDMA       |  WIP       |pl080              | Need DT bindings and DMA mux support. https://www.marc.info/?l=devicetree&m=141050745127259&w=1|
 | LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
 | PWM         |    ?       |?                  | Driver for LPC32xx should work(?). |
@@ -49,7 +50,6 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | ADC         |Not started |?                  | IIO driver.|
 | DAC         |Not started |?                  | IIO driver.|
 | EEPROM      |Not started |?                  | Should use new EEPROM framework if it goes upstream.|
-| Flash       |Not started |?                  | MTD driver. Needs to use IAP in boot rom.|
 
 Peripherals not in the table above are not a priority at this time. 
 
