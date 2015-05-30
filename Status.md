@@ -33,6 +33,7 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | Ethernet    |  Done      |lpc1850-dwmac      | DesignWare GMAC glue. |
 | USB OTG PHY |  Done      |lpc1850-usb-otg-phy| PHY driver. |
 | SPIFI       |  Done      |lpc1773-spifi      | SPI-NOR driver for SPIFI.|
+| DMA MUX     |  Done      |lpc1850-dmamux     | DMA router driver.|
 | USB0 OTG    |   OK       |generic-ehci       | Standard EHCI driver. |
 | USB1        |   OK       |generic-ehci       | Standard EHCI driver. |
 | SD/MMC      |   OK       |dw-mshc            | DesignWare SD/MMC. Has some issues. |
@@ -40,7 +41,7 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | GPIO GRP INT| Started    |lpc1850-grp-int    | Work on irqchip in progress.|
 | GPIO PIN INT| Started    |lpc1850-pin-int    | Work on irqchip in progress.|
 | Flash       | Started    |lpc1857-flash      | MTD driver. Needs to use IAP in boot rom.|
-| GPDMA       |  WIP       |pl080              | Need DT bindings and DMA mux support. https://www.marc.info/?l=devicetree&m=141050745127259&w=1|
+| GPDMA       |  WIP       |pl080              | Need DT bindings. https://www.marc.info/?l=devicetree&m=141050745127259&w=1|
 | LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
 | PWM         |    ?       |?                  | Driver for LPC32xx should work(?). |
 | WWDT        |    ?       |?                  | Old driver should be rewritten to new WDT framework. |
