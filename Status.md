@@ -12,7 +12,7 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | dwmac (Ethernet)   | Accepted   | 4.2               | |
 | pl172 mpmc (EMC)   | Posted     |                   | |
 | rtc                | Posted v2  |                   | |
-| uart               | Posted     |                   | |
+| uart               | Posted v2  |                   | |
 | usb otg phy        | Posted v3  |                   | |
 | spifi              | Posted     |                   | |
 
