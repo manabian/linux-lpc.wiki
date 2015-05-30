@@ -38,6 +38,7 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | USB1        |   OK       |generic-ehci       | Standard EHCI driver. |
 | SD/MMC      |   OK       |dw-mshc            | DesignWare SD/MMC. Has some issues. |
 | SSP         |   OK       |pl022              | Not tested. Dev board doesn't have SPI devices. |
+| CAN         |   OK       |c_can              | Should be support by CAN_C driver. Untested.|
 | GPIO GRP INT| Started    |lpc1850-grp-int    | Work on irqchip in progress.|
 | GPIO PIN INT| Started    |lpc1850-pin-int    | Work on irqchip in progress.|
 | Flash       | Started    |lpc1857-flash      | MTD driver. Needs to use IAP in boot rom.|
@@ -47,7 +48,6 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | WWDT        |    ?       |?                  | Old driver should be rewritten to new WDT framework. |
 | M0-core     |    -       |?                  | Worked on by 3rd-party.|
 | I2S         |Not started |-                  | LPC32xx driver might be useable. |
-| CAN         |Not tested  |c_can              | Should be support by CAN_C driver. Untested.|
 | NAND        |Not started |?                  | Needs some glue code/DT?.|
 | ADC         |Not started |?                  | IIO driver.|
 | DAC         |Not started |?                  | IIO driver.|
