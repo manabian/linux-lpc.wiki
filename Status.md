@@ -43,7 +43,7 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | Flash       | Started    |lpc1857-flash      | MTD driver. Needs to use IAP in boot rom.|
 | GPDMA       |  WIP       |pl080              | Need DT bindings. https://www.marc.info/?l=devicetree&m=141050745127259&w=1|
 | LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
-| MC PWM      |    ?       |?                  | See https://patchwork.kernel.org/patch/1741221/. |
+| MC PWM      |    ?       |lpc3220-motor-pwm  | See https://patchwork.kernel.org/patch/1741221/. |
 | WWDT        |    ?       |?                  | Old driver should be rewritten to new WDT framework. |
 | M0-core     |    -       |?                  | Worked on by 3rd-party.|
 | I2S         |Not started |-                  | LPC32xx driver might be useable. |
