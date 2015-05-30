@@ -5,7 +5,7 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | What               |   Status   |Kernel             | Notes                                |
 | :----------------- |:----------:|:-----------------:| :------------------------------------|
 | Base + clocksource | Accepted   | 4.2               | |
-| clk (CGU and CCU)  | Posted v2  |                   | |
+| clk (CGU and CCU)  | Posted v4  |                   | |
 | pinctrl (SCU)      | Accepted   | 4.2               | |
 | gpio               | Accepted   | 4.2               | |
 | reset (RGU)        | Accepted   | 4.2               | |
@@ -13,7 +13,8 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | pl172 mpmc (EMC)   | Posted     |                   | |
 | rtc                | Posted v2  |                   | |
 | uart               | Posted     |                   | |
-| usb otg phy        | Posted     |                   | |
+| usb otg phy        | Posted v3  |                   | |
+| spifi              | Posted     |                   | |
 
 ##LPC18xx/43xx peripheral drivers
 | Peripheral  |   Status   |Driver             | Notes                                |
