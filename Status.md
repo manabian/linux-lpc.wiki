@@ -53,7 +53,7 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | DAC         |Not started |?                  | IIO driver.|
 | EEPROM      |Not started |?                  | Should use new EEPROM framework if it goes upstream.|
 
-Peripherals not in the table above are not a priority at this time. 
+Peripherals not in the table above are not a priority at this time.
 
 ##Upstreaming Log
 * 2015-04-01 [PATCH 0/6] Add support for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=142792344110733&w=2
