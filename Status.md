@@ -42,12 +42,12 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | GPIO GRP INT| Started    |lpc1850-grp-int    | Work on irqchip in progress.|
 | GPIO PIN INT| Started    |lpc1850-pin-int    | Work on irqchip in progress.|
 | Flash       | Started    |lpc1857-flash      | MTD driver. Needs to use IAP in boot rom.|
+| I2S         | Started    |lpc1850-i2s        | ASoC driver. |
 | GPDMA       |  WIP       |pl080              | Need DT bindings. https://www.marc.info/?l=devicetree&m=141050745127259&w=1|
 | LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
 | MC PWM      |    ?       |lpc3220-motor-pwm  | See https://patchwork.kernel.org/patch/1741221/. |
 | WWDT        |    ?       |?                  | Old driver should be rewritten to new WDT framework. |
 | M0-core     |    -       |?                  | Worked on by 3rd-party.|
-| I2S         |Not started |-                  | LPC32xx driver might be useable. |
 | NAND        |Not started |?                  | Needs some glue code/DT?.|
 | ADC         |Not started |?                  | IIO driver.|
 | DAC         |Not started |?                  | IIO driver.|
