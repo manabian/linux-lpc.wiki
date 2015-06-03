@@ -55,6 +55,13 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 
 Peripherals not in the table above are not a priority at this time.
 
+##EA4357 Development Kit
+| Device      |   Status   |Driver             | Notes                                |
+| :---------- |:----------:|:-----------------:| :------------------------------------|
+| UDA1380     |   -        |uda1380            | Mainline ASoC CODEC driver needs DT bindings |
+| PCA9532     |   -        |pca9532            | Mainline led driver needs DT bindings |
+| MMA7455     |   -        |mma7455            | http://marc.info/?l=linux-omap&m=125865112103416&w=2 |
+
 ##Upstreaming Log
 * 2015-04-01 [PATCH 0/6] Add support for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=142792344110733&w=2
 * 2015-04-02 [PATCH 0/6] Clk drivers for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=142800699801335&w=2
