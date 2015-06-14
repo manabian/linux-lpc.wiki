@@ -15,6 +15,7 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | rtc                | Posted v2  |                   | |
 | usb otg phy        | Posted v3  |                   | |
 | spifi              | Posted v3  |                   | |
+| dma                | Posted RFC |                   | |
 
 ##LPC18xx/43xx peripheral drivers
 | Peripheral  |   Status   |Driver             | Notes                                |
