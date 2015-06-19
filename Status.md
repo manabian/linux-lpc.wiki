@@ -10,7 +10,7 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | reset (RGU)        | Accepted   | 4.2               | |
 | dwmac (Ethernet)   | Accepted   | 4.2               | |
 | uart               | Accepted   | 4.2               | |
-| clk (CGU and CCU)  | Posted v4  |                   | |
+| clk (CGU and CCU)  | Accepted   | 4.2               | |
 | pl172 mpmc (EMC)   | Posted     |                   | |
 | rtc                | Posted v2  |                   | |
 | usb otg phy        | Posted v3  |                   | |
