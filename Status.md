@@ -1,5 +1,5 @@
 # Status
-The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
+Stuff is going upstream and Linux 4.2 will have good base support for LPC18xx/43xx controllers. See tables below for details about each peripheral.
 
 ##Upstreaming
 | What               |   Status   |Kernel             | Notes                                |
@@ -63,15 +63,3 @@ Peripherals not in the table above are not a priority at this time.
 | UDA1380     |   -        |uda1380            | Mainline ASoC CODEC driver needs DT bindings |
 | PCA9532     |   -        |pca9532            | Mainline led driver needs DT bindings |
 | MMA7455     |   -        |mma7455            | http://marc.info/?l=linux-omap&m=125865112103416&w=2 |
-
-##Upstreaming Log
-* 2015-04-01 [PATCH 0/6] Add support for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=142792344110733&w=2
-* 2015-04-02 [PATCH 0/6] Clk drivers for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=142800699801335&w=2
-* 2015-04-03 [PATCH 0/6] pinctrl and gpio drivers for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=142809603923716&w=2
-
-
-* 2015-04-27 [PATCH v2 0/7] Add support for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=143016894704253&w=2
-* 2015-04-27 [PATCH v2 0/4] Clk drivers for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=143017088804894&w=2
-* 2015-04-27 [PATCH v2 0/2] pinctrl for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=143017304205537&w=2
-* 2015-04-27 [PATCH 0/2] reset driver for NXP LPC18xx family: http://marc.info/?l=linux-arm-kernel&m=143017407705816&w=2
-* 2015-04-28 [PATCH 0/2] Add support for PL172 memory-controller: http://marc.info/?l=devicetree&m=143024189625522&w=2
