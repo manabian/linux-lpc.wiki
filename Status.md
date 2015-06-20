@@ -42,7 +42,8 @@ The Embedded Artist LPC4357 boards boots up and a lot of stuff is working.
 | CAN         |   OK       |c_can              | Should be support by CAN_C driver. Untested.|
 | GPIO GRP INT| Started    |lpc1850-grp-int    | Work on irqchip in progress.|
 | GPIO PIN INT| Started    |lpc1850-pin-int    | Work on irqchip in progress.|
-| Flash       | Started    |lpc1857-flash      | MTD driver. Needs to use IAP in boot rom.|
+| Boot ROM    | Started    |lpc1857-boot-rom   | Firmware driver for ROM API; IAP, OTP, etc. |
+| Flash       | Started    |lpc1857-flash      | MTD driver. Needs above firmware driver. |
 | I2S         | Started    |lpc1850-i2s        | ASoC driver. |
 | GPDMA       |  WIP       |pl080              | Need DT bindings. https://www.marc.info/?l=devicetree&m=141050745127259&w=1|
 | LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
