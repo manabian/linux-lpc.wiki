@@ -48,8 +48,8 @@ Stuff is going upstream and Linux 4.2 will have good base support for LPC18xx/43
 | I2S         | Started    |lpc1850-i2s        | ASoC driver. |
 | LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
 | MC PWM      |    ?       |lpc3220-motor-pwm  | See https://patchwork.kernel.org/patch/1741221/. |
-| WWDT        |    ?       |?                  | Old driver should be rewritten to new WDT framework. |
-| M0-core     |    -       |?                  | Worked on by 3rd-party.|
+| WWDT        |    -       |?                  | Worked on by 3rd-party.|
+| M0-core     |    -       |?                  | remoteproc driver. Worked on by 3rd-party.|
 | NAND        |Not started |?                  | Needs some glue code/DT?.|
 | ADC         |Not started |?                  | IIO driver.|
 | DAC         |Not started |?                  | IIO driver.|
