@@ -7,10 +7,10 @@ Stuff is going upstream and Linux 4.2 will have good base support for LPC18xx/43
 | Base + clocksource | Accepted   | 4.2               | |
 | pinctrl (SCU)      | Accepted   | 4.2               | |
 | gpio               | Accepted   | 4.2               | |
-| reset (RGU)        | Accepted   | 4.2               | |
 | dwmac (Ethernet)   | Accepted   | 4.2               | |
 | uart               | Accepted   | 4.2               | |
 | clk (CGU and CCU)  | Accepted   | 4.2               | |
+| reset (RGU)        | Accepted   | 4.3?              | Accepted for 4.2 but never made it. |
 | pl172 mpmc (EMC)   | Posted     |                   | |
 | rtc                | Posted v2  |                   | |
 | usb otg phy        | Posted v3  |                   | |
