@@ -13,8 +13,8 @@ Stuff is going upstream and Linux 4.2 will have good base support for LPC18xx/43
 | reset (RGU)        | Accepted   | 4.3?              | Accepted for 4.2 but never made it. |
 | pl172 mpmc (EMC)   | Posted     |                   | |
 | rtc                | Posted v2  |                   | |
-| usb otg phy        | Posted v3  |                   | |
-| spifi              | Posted v3  |                   | |
+| usb otg phy        | Posted v4  |                   | |
+| spifi              | Posted v4  |                   | |
 | dma                | Posted RFC |                   | |
 
 ##LPC18xx/43xx peripheral drivers
