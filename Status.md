@@ -16,7 +16,7 @@ Stuff is going upstream and Linux 4.2 will have good base support for LPC18xx/43
 | usb otg phy        | Posted v4  |                   | |
 | spifi              | Posted v4  |                   | |
 | dma                | Posted     |                   | |
-| creg clk           | Upcoming   |                   | |
+| creg clk           | Posted     |                   | |
 | i2c                | Upcoming   |                   | |
 
 ##LPC18xx/43xx peripheral drivers
