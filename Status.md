@@ -3,6 +3,7 @@ Stuff is going upstream and Linux 4.2 will have good base support for LPC18xx/43
 
 ##Upstreaming
 Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
+
 | What               |   Status   |Kernel             | Notes                                |
 | :----------------- |:----------:|:-----------------:| :------------------------------------|
 | Base + clocksource | Accepted   | 4.2               | |
