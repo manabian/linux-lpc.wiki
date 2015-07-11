@@ -2,6 +2,7 @@
 Stuff is going upstream and Linux 4.2 will have good base support for LPC18xx/43xx controllers. See tables below for details about each peripheral.
 
 ##Upstreaming
+Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | What               |   Status   |Kernel             | Notes                                |
 | :----------------- |:----------:|:-----------------:| :------------------------------------|
 | Base + clocksource | Accepted   | 4.2               | |
@@ -17,6 +18,7 @@ Stuff is going upstream and Linux 4.2 will have good base support for LPC18xx/43
 | spifi              | Posted v4  |                   | |
 | dma                | Posted     |                   | |
 | creg clk           | Posted     |                   | |
+| wwdt               | Posted     |                   | Done by Ariel D'Alessandro. |
 | i2c                | Upcoming   |                   | |
 
 ##LPC18xx/43xx peripheral drivers
