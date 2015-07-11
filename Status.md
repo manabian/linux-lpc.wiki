@@ -12,10 +12,12 @@ Stuff is going upstream and Linux 4.2 will have good base support for LPC18xx/43
 | clk (CGU and CCU)  | Accepted   | 4.2               | |
 | reset (RGU)        | Accepted   | 4.3?              | Accepted for 4.2 but never made it. |
 | pl172 mpmc (EMC)   | Posted     |                   | |
-| rtc                | Posted v2  |                   | |
+| rtc                | Posted v3  |                   | |
 | usb otg phy        | Posted v4  |                   | |
 | spifi              | Posted v4  |                   | |
-| dma                | Posted RFC |                   | |
+| dma                | Posted     |                   | |
+| creg clk           | Upcoming   |                   | |
+| i2c                | Upcoming   |                   | |
 
 ##LPC18xx/43xx peripheral drivers
 | Peripheral  |   Status   |Driver             | Notes                                |
