@@ -20,7 +20,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | dma                | Posted     |                   | |
 | creg clk           | Posted     |                   | |
 | wwdt               | Posted     |                   | Done by Ariel D'Alessandro. |
-| i2c                | Upcoming   |                   | |
+| i2c                | Posted     |                   | |
 
 ##LPC18xx/43xx peripheral drivers
 | Peripheral  |   Status   |Driver             | Notes                                |
