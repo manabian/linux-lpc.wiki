@@ -21,6 +21,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | creg clk           | Posted     |                   | |
 | wwdt               | Posted     |                   | Done by Ariel D'Alessandro. |
 | i2c                | Posted     |                   | |
+| dts for 4.3        | Upcoming   |                   | |
 
 ##LPC18xx/43xx peripheral drivers
 | Peripheral  |   Status   |Driver             | Notes                                |
