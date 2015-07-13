@@ -13,7 +13,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | uart               | Accepted   | 4.2               | |
 | clk (CGU and CCU)  | Accepted   | 4.2               | |
 | reset (RGU)        | Accepted   | 4.3?              | Accepted for 4.2 but never made it. |
-| pl172 mpmc (EMC)   | Posted     |                   | |
+| pl172 mpmc (EMC)   | Posted v2  |                   | |
 | rtc                | Posted v3  |                   | |
 | usb otg phy        | Posted v4  |                   | |
 | spifi              | Posted v4  |                   | |
