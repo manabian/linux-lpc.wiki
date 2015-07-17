@@ -14,14 +14,14 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | clk (CGU and CCU)  | Accepted   | 4.2               | |
 | reset (RGU)        | Accepted   | 4.3?              | Accepted for 4.2 but never made it. |
 | usb otg phy        | Accepted   | 4.3               | |
-| pl172 mpmc (EMC)   | Posted v2  |                   | |
+| dts for 4.3 part 1 | Accepted   | 4.3               | |
+| pl172 mpmc (EMC)   | Accepted   | 4.3               | |
 | rtc                | Posted v3  |                   | |
 | spifi              | Posted v4  |                   | |
 | dma                | Posted     |                   | |
 | creg clk           | Posted     |                   | |
 | wwdt               | Posted     |                   | Done by Ariel D'Alessandro. |
 | i2c                | Posted     |                   | |
-| dts for 4.3        | Posted     |                   | |
 
 ##LPC18xx/43xx peripheral drivers
 | Peripheral  |   Status   |Driver             | Notes                                |
