@@ -16,7 +16,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | usb otg phy        | Accepted   | 4.3               | |
 | dts for 4.3 part 1 | Accepted   | 4.3               | |
 | pl172 mpmc (EMC)   | Accepted   | 4.3               | |
-| rtc                | Posted v3  |                   | |
+| rtc                | Accepted   | 4.3               | |
 | spifi              | Posted v4  |                   | |
 | dma                | Posted     |                   | |
 | creg clk           | Posted     |                   | |
