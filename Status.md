@@ -54,12 +54,12 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | I2S         | Started    |lpc1850-i2s        | ASoC driver. |
 | LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
 | MC PWM      |    ?       |lpc3220-motor-pwm  | See https://patchwork.kernel.org/patch/1741221/. |
-| WWDT        |    -       |?                  | Worked on by 3rd-party.|
+| WWDT        | Done       |lpc1850-wwdt       | Worked on by Ariel D'Alessandro.|
 | M0-core     |    -       |?                  | remoteproc driver. Worked on by 3rd-party.|
 | NAND        |Not started |?                  | Needs some glue code/DT?.|
 | ADC         |Not started |?                  | IIO driver.|
 | DAC         |Not started |?                  | IIO driver.|
-| EEPROM      |Not started |?                  | Should use new EEPROM framework if it goes upstream.|
+| EEPROM      |Not started |?                  | Should use new nvmem framework if it goes upstream.|
 
 Peripherals not in the table above are not a priority at this time.
 
