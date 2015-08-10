@@ -15,6 +15,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | reset (RGU)        | Accepted   | 4.3?              | Accepted for 4.2 but never made it. |
 | usb otg phy        | Accepted   | 4.3               | |
 | dts for 4.3 part 1 | Accepted   | 4.3               | |
+| dts for 4.3 part 2 | Accepted   | 4.3               | |
 | pl172 mpmc (EMC)   | Accepted   | 4.3               | |
 | rtc                | Accepted   | 4.3               | |
 | wwdt               | Accepted   | 4.3               | By Ariel D'Alessandro. |
