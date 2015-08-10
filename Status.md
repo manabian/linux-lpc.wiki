@@ -74,6 +74,7 @@ Peripherals not in the table above are not a priority at this time.
 
 ##EA4357 Development Kit
 Devices on EA4357 that either needs a driver or changes to work.
+
 | Device      |   Status   |Driver             | Notes                                |
 | :---------- |:----------:|:-----------------:| :------------------------------------|
 | UDA1380     |   -        |uda1380            | Mainline ASoC CODEC driver needs DT bindings |
