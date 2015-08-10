@@ -17,10 +17,10 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | dts for 4.3 part 1 | Accepted   | 4.3               | |
 | pl172 mpmc (EMC)   | Accepted   | 4.3               | |
 | rtc                | Accepted   | 4.3               | |
+| wwdt               | Accepted   | 4.3               | By Ariel D'Alessandro. |
 | spifi              | Posted v4  |                   | |
 | dma                | Posted     |                   | |
 | creg clk           | Posted     |                   | |
-| wwdt               | Posted     |                   | By Ariel D'Alessandro. |
 | i2c                | Posted     |                   | |
 | sct-pwm            | Posted     |                   | By Ariel D'Alessandro. |
 
