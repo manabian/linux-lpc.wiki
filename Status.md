@@ -62,11 +62,18 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | NAND        |Not started |?                  | Needs some glue code/DT?.|
 | ADC         |Not started |?                  | IIO driver.|
 | DAC         |Not started |?                  | IIO driver.|
-| EEPROM      |Not started |?                  | Should use new nvmem framework if it goes upstream.|
+| EEPROM      |Not started |?                  | NVMEM driver.|
 
 Peripherals not in the table above are not a priority at this time.
 
+##Mainline driver TODO
+* Properly fix unused clock disabling. Issues on USB0 and AMBA devices (CGU+CCU).
+* Fix USB0PLL code in CGU and allow USB0 clock setup in Linux.
+* Add support for assigning parents and rates on internal CGU clocks (assigned clocks).
+* Revisit CCU clock table and try to split it per CCU unit.
+
 ##EA4357 Development Kit
+Devices on EA4357 that either needs a driver or changes to work.
 | Device      |   Status   |Driver             | Notes                                |
 | :---------- |:----------:|:-----------------:| :------------------------------------|
 | UDA1380     |   -        |uda1380            | Mainline ASoC CODEC driver needs DT bindings |
