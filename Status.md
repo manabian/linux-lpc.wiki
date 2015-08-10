@@ -20,8 +20,10 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | spifi              | Posted v4  |                   | |
 | dma                | Posted     |                   | |
 | creg clk           | Posted     |                   | |
-| wwdt               | Posted     |                   | Done by Ariel D'Alessandro. |
+| wwdt               | Posted     |                   | By Ariel D'Alessandro. |
 | i2c                | Posted     |                   | |
+| sct-pwm            | Posted     |                   | By Ariel D'Alessandro. |
+
 
 ##LPC18xx/43xx peripheral drivers
 | Peripheral  |   Status   |Driver             | Notes                                |
@@ -54,7 +56,8 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | I2S         | Started    |lpc1850-i2s        | ASoC driver. |
 | LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
 | MC PWM      |    ?       |lpc3220-motor-pwm  | See https://patchwork.kernel.org/patch/1741221/. |
-| WWDT        | Done       |lpc1850-wwdt       | Worked on by Ariel D'Alessandro.|
+| WWDT        | Done       |lpc1850-wwdt       | By Ariel D'Alessandro.|
+| SCT         | Done       |lpc1850-sct-pwm    | PWM driver for SCT by Ariel D'Alessandro.|
 | M0-core     |    -       |?                  | remoteproc driver. Worked on by 3rd-party.|
 | NAND        |Not started |?                  | Needs some glue code/DT?.|
 | ADC         |Not started |?                  | IIO driver.|
