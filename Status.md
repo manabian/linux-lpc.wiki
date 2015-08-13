@@ -19,7 +19,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | pl172 mpmc (EMC)   | Accepted   | 4.3               | |
 | rtc                | Accepted   | 4.3               | |
 | wwdt               | Accepted   | 4.3               | By Ariel D'Alessandro. |
-| spifi              | Accepted   |                   | |
+| spifi              | Accepted   | 4.3               | |
 | dma                | Posted     |                   | |
 | creg clk           | Posted     |                   | |
 | i2c                | Posted     |                   | |
