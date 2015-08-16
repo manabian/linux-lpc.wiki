@@ -22,7 +22,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | spifi              | Accepted   | 4.3               | |
 | dma                | Posted     |                   | |
 | creg clk           | Posted     |                   | |
-| i2c                | Posted     |                   | |
+| i2c                | Posted v2  |                   | |
 | sct-pwm            | Posted     |                   | By Ariel D'Alessandro. |
 
 
