@@ -21,7 +21,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | wwdt               | Accepted   | 4.3               | By Ariel D'Alessandro. |
 | spifi              | Accepted   | 4.3               | |
 | dma                | Accepted   | 4.3               | |
-| i2c                | Accepted   |                   | |
+| i2c                | Accepted   | 4.3               | |
 | creg clk           | Posted     |                   | |
 | sct-pwm            | Posted     |                   | By Ariel D'Alessandro. |
 
