@@ -51,7 +51,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | SSP         |   OK       |pl022              | Not tested. Dev board doesn't have SPI devices. |
 | CAN         |   OK       |c_can              | Should be support by CAN_C driver. Untested.|
 | GPDMA       |   OK       |pl080              | ARM PL080 driver works.|
-| LCD         |   OK       |pl110              | Should be supported by amba-clcd. Untested. |
+| LCD         |   OK       |pl111              | Should be supported by amba-clcd. Untested. |
 | GPIO GRP INT| Started    |lpc1850-grp-int    | Work on irqchip in progress.|
 | Boot ROM    | Started    |lpc1857-boot-rom   | Firmware driver for ROM API; IAP, OTP, etc. |
 | Flash       | Started    |lpc1857-flash      | MTD driver. Needs above firmware driver. |
