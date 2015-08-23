@@ -50,16 +50,16 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | SD/MMC      |   OK       |dw-mshc            | DesignWare SD/MMC. Has some issues. |
 | SSP         |   OK       |pl022              | Not tested. Dev board doesn't have SPI devices. |
 | CAN         |   OK       |c_can              | Should be support by CAN_C driver. Untested.|
-| GPDMA       |   OK       |pl080              | ARM PL080 driver.|
+| GPDMA       |   OK       |pl080              | ARM PL080 driver works.|
+| LCD         |   OK       |pl110              | Should be supported by amba-clcd. Untested. |
 | GPIO GRP INT| Started    |lpc1850-grp-int    | Work on irqchip in progress.|
 | Boot ROM    | Started    |lpc1857-boot-rom   | Firmware driver for ROM API; IAP, OTP, etc. |
 | Flash       | Started    |lpc1857-flash      | MTD driver. Needs above firmware driver. |
 | I2S         | Started    |lpc1850-i2s        | ASoC driver. |
-| LCD         |    ?       |pl110              | Should be supported by amba-clcd. Untested. |
 | MC PWM      |    ?       |lpc3220-motor-pwm  | See https://patchwork.kernel.org/patch/1741221/. |
 | WWDT        | Done       |lpc1850-wwdt       | Watchdog driver by Ariel D'Alessandro.|
 | SCT         | Done       |lpc1850-sct-pwm    | PWM driver for SCT by Ariel D'Alessandro.|
-| M0-core     |    -       |?                  | remoteproc driver by Ariel D'Alessandro.|
+| M0-core     |    ?       |?                  | remoteproc driver by Ariel D'Alessandro.|
 | NAND        |Not started |?                  | Needs some glue code/DT?.|
 | ADC         |Not started |?                  | IIO driver.|
 | DAC         |Not started |?                  | IIO driver.|
