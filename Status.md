@@ -50,7 +50,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | SD/MMC      |   OK       |dw-mshc            | DesignWare SD/MMC. Has some issues. |
 | SSP         |   OK       |pl022              | Not tested. Dev board doesn't have SPI devices. |
 | CAN         |   OK       |c_can              | Should be support by CAN_C driver. Untested.|
-| GPDMA       |   OK       |pl080              | Need DT bindings. https://www.marc.info/?l=devicetree&m=141050745127259&w=1|
+| GPDMA       |   OK       |pl080              | ARM PL080 driver.|
 | GPIO GRP INT| Started    |lpc1850-grp-int    | Work on irqchip in progress.|
 | Boot ROM    | Started    |lpc1857-boot-rom   | Firmware driver for ROM API; IAP, OTP, etc. |
 | Flash       | Started    |lpc1857-flash      | MTD driver. Needs above firmware driver. |
