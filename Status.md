@@ -12,18 +12,18 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | dwmac (Ethernet)   | Accepted   | 4.2               | |
 | uart               | Accepted   | 4.2               | |
 | clk (CGU and CCU)  | Accepted   | 4.2               | |
-| reset (RGU)        | Accepted   | 4.3?              | Accepted for 4.2 but never made it. |
+| reset (RGU)        | Accepted   | 4.3               | |
 | usb otg phy        | Accepted   | 4.3               | |
 | dts for 4.3 part 1 | Accepted   | 4.3               | |
 | dts for 4.3 part 2 | Accepted   | 4.3               | |
 | pl172 mpmc (EMC)   | Accepted   | 4.3               | |
 | rtc                | Accepted   | 4.3               | |
-| wwdt               | Accepted   | 4.3               | By Ariel D'Alessandro. |
 | spifi              | Accepted   | 4.3               | |
 | dma                | Accepted   | 4.3               | |
 | i2c                | Accepted   | 4.3               | |
 | creg clk           | Posted     |                   | |
-| sct-pwm            | Posted     |                   | By Ariel D'Alessandro. |
+| wwdt               | Posted v5  |                   | By Ariel D'Alessandro. |
+| sct-pwm            | Posted v2  |                   | By Ariel D'Alessandro. |
 
 
 ##LPC18xx/43xx peripheral drivers
