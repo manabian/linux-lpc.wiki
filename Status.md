@@ -21,9 +21,9 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | spifi              | Accepted   | 4.3               | |
 | dma                | Accepted   | 4.3               | |
 | i2c                | Accepted   | 4.3               | |
+| wwdt               | Accepted   | 4.3               | By Ariel D'Alessandro. |
+| sct-pwm            | Accepted   | 4.3               | By Ariel D'Alessandro. |
 | creg clk           | Posted     |                   | |
-| wwdt               | Posted v5  |                   | By Ariel D'Alessandro. |
-| sct-pwm            | Posted v2  |                   | By Ariel D'Alessandro. |
 
 
 ##LPC18xx/43xx peripheral drivers
@@ -63,7 +63,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | NAND        |Not started |?                  | Needs some glue code/DT?.|
 | ADC         |Not started |?                  | IIO driver.|
 | DAC         |Not started |?                  | IIO driver.|
-| EEPROM      |Not started |?                  | NVMEM driver.|
+| EEPROM      |   WIP      |lpc1857-eeprom     | NVMEM driver by Ariel D'Alessandro.|
 
 Peripherals not in the table above are not a priority at this time.
 
