@@ -8,7 +8,7 @@
 | UART              | 8250-compatible  | 8250-compatible    | 8250-compatible         | 8250-compatible    |
 | I2C               | LPC24xx I2C      | LPC24xx I2C        | LPC24xx I2C             | PNX4008 I2C        |
 | DMA-controller    | ARM PL080        | ARM PL080          | ARM PL080               | ARM PL080          |
-| Memory-controller | ARM PL172        | ARM PL172          | ARM PL172               | ARM GX175?         |
+| Memory-controller | ARM PL172        | ARM PL172          | ARM PL172               | ARM PL175         |
 | LCD-controller    | ARM PL111        | ARM PL111          | ARM PL111               | ARM PL111          |
 | Ethernet          | LPC-Ethernet     | LPC-Ethernet       | DesignWare GMAC         | LPC-Ethernet       |
 | Watchdog          | LPC24xx WDT      | LPC24xx WDT+window | LPC24xx WDT+window      | PNX4008 WDT        |
