@@ -13,7 +13,7 @@
 | Ethernet          | LPC-Ethernet     | LPC-Ethernet       | DesignWare GMAC         | LPC-Ethernet       |
 | Watchdog          | LPC24xx WDT      | LPC24xx WDT+window | LPC24xx WDT+window      | PNX4008 WDT        |
 | RTC               | LPC24xx RTC      | LPC24xx RTC++      | LPC24xx RTC++           | LPC32xx RTC        |
-| CAN               | SJA1000          | SJA1000            | Bosch C_CAN             | -                  |
+| CAN               | Similar to SJA1000 | Similar to SJA1000 | Bosch C_CAN           | -                  |
 | I2S               | LPC24xx I2S      | LPC24xx I2S++      | LPC24xx I2S++           | LPC24xx I2S++      |
 | GPIO              | LPC24xx GPIO     | LPC24xx w/o legacy | LPC18xx GPIO            | LPC32xx gpio       |
 | Pin-controller    | LPC24xx Pin Conf | LPC178x I/O Conf   | SCU                     | LPC32xx SYSCON     |
