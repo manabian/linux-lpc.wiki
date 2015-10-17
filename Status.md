@@ -82,4 +82,4 @@ Devices on EA4357 that either needs a driver or changes to work.
 | :---------- |:----------:|:-----------------:| :------------------------------------|
 | UDA1380     |   -        |uda1380            | Mainline ASoC CODEC driver needs DT bindings |
 | PCA9532     |   -        |pca9532            | Mainline led driver needs DT bindings |
-| MMA7455     |   -        |mma7455            | http://marc.info/?l=linux-omap&m=125865112103416&w=2 |
+| MMA7455     |   Done     |mma7455            | Simple IIO accel driver |
