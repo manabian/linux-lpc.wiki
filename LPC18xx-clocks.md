@@ -8,6 +8,7 @@ Digaram taken from the NXP LPC43XX User manual (UM10503)
 ![LPC18xx CGU](https://raw.githubusercontent.com/wiki/manabian/linux-lpc/lpc18xx_clk_cgu.png)
 Digaram taken from the NXP LPC43XX User manual (UM10503)
 
+### CGU base clocks
 | Number | Name              | Description                          |
 |:------:|:------------------|:-------------------------------------|
 |   0    | BASE_SAFE_CLK     | Base safe clock (always on) for WWDT |
