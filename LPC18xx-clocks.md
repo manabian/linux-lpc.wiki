@@ -4,6 +4,7 @@ The main clock system on LPC18xx/LPC43xx consist of 3 clock hardware blocks; CGU
 ![LPC18xx CGU/CCU](https://raw.githubusercontent.com/wiki/manabian/linux-lpc/lpc18xx_clk_cgu_ccu.png)
 Digaram taken from the NXP LPC43XX User manual (UM10503)
 
+The registers for control the '32 kHz OSC' is not a part of the CGU itself but lives in the CREG block.
 
 ## CGU - Clock Generation Unit
 ![LPC18xx CGU](https://raw.githubusercontent.com/wiki/manabian/linux-lpc/lpc18xx_clk_cgu.png)
