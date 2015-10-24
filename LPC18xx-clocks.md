@@ -9,6 +9,16 @@ Digaram taken from the NXP LPC43XX User manual (UM10503)
 ![LPC18xx CGU](https://raw.githubusercontent.com/wiki/manabian/linux-lpc/lpc18xx_clk_cgu.png)
 Digaram taken from the NXP LPC43XX User manual (UM10503)
 
+### Device tree representation
+```
+cgu: clock-controller@40050000 {
+	compatible = "nxp,lpc1850-cgu";
+	reg = <0x40050000 0x1000>;
+	#clock-cells = <1>;
+	clocks = <&xtal>, <&creg_clk 1>, <&enet_rx_clk>, <&enet_tx_clk>, <&gp_clkin>;
+};
+```
+
 ### CGU base clocks
 | Number | Name              | Description                          |
 |:------:|:------------------|:-------------------------------------|
