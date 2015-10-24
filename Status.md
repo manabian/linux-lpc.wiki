@@ -62,8 +62,8 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | MC PWM      | Done?      |lpc3220-motor-pwm  | See https://patchwork.kernel.org/patch/1741221/. |
 | WWDT        | Done       |lpc1850-wwdt       | Watchdog driver by Ariel D'Alessandro.|
 | SCT         | Done       |lpc1850-sct-pwm    | PWM driver for SCT by Ariel D'Alessandro.|
+| EEPROM      | Done       |lpc1857-eeprom     | NVMEM driver by Ariel D'Alessandro.|
 | M0-core     |    ?       |?                  | remoteproc driver by Ariel D'Alessandro.|
-| EEPROM      |   WIP      |lpc1857-eeprom     | NVMEM driver by Ariel D'Alessandro.|
 | ADC         |   WIP      |lpc1850-adc        | IIO driver by CIAA community.|
 | NAND        |Not started |?                  | Needs some glue code/DT?.|
 | DAC         |Not started |lpc1850-dac        | IIO driver.|
