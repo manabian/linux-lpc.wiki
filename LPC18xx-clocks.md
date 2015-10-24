@@ -9,7 +9,7 @@ Digaram taken from the NXP LPC43XX User manual (UM10503)
 ![LPC18xx CGU](https://raw.githubusercontent.com/wiki/manabian/linux-lpc/lpc18xx_clk_cgu.png)
 Digaram taken from the NXP LPC43XX User manual (UM10503)
 
-### Device tree representation
+**Device tree representation**
 ```
 cgu: clock-controller@40050000 {
 	compatible = "nxp,lpc1850-cgu";
@@ -107,6 +107,23 @@ cgu: clock-controller@40050000 {
 | BASE_SPI_CLK    | CLK_SPI             | |
 | BASE_ADCHS_CLK  | CLK_ADCHS           | |
 
+**Device tree representation**
+```
+ccu1: clock-controller@40051000 {
+	compatible = "nxp,lpc1850-ccu";
+	reg = <0x40051000 0x1000>;
+	#clock-cells = <1>;
+	clocks = <&cgu BASE_APB3_CLK>,   <&cgu BASE_APB1_CLK>,
+		 <&cgu BASE_SPIFI_CLK>,  <&cgu BASE_CPU_CLK>,
+		 <&cgu BASE_PERIPH_CLK>, <&cgu BASE_USB0_CLK>,
+		 <&cgu BASE_USB1_CLK>,   <&cgu BASE_SPI_CLK>;
+	clock-names = "base_apb3_clk",   "base_apb1_clk",
+		      "base_spifi_clk",  "base_cpu_clk",
+		      "base_periph_clk", "base_usb0_clk",
+		      "base_usb1_clk",   "base_spi_clk";
+};
+```
+
 ### CCU2 branch clocks
 | Base clock      | Branch clock        | Description                          |
 |:----------------|:--------------------|:-------------------------------------|
@@ -118,3 +135,20 @@ cgu: clock-controller@40050000 {
 | BASE_SSP1_CLK   | CLK_APB2_SSP1       | |
 | BASE_SSP0_CLK   | CLK_APB0_SSP0       | |
 | BASE_SDIO_CLK   | CLK_SDIO            | |
+
+**Device tree representation**
+```
+ccu2: clock-controller@40052000 {
+	compatible = "nxp,lpc1850-ccu";
+	reg = <0x40052000 0x1000>;
+	#clock-cells = <1>;
+	clocks = <&cgu BASE_AUDIO_CLK>, <&cgu BASE_UART3_CLK>,
+		 <&cgu BASE_UART2_CLK>, <&cgu BASE_UART1_CLK>,
+		 <&cgu BASE_UART0_CLK>, <&cgu BASE_SSP1_CLK>,
+		 <&cgu BASE_SSP0_CLK>,  <&cgu BASE_SDIO_CLK>;
+	clock-names = "base_audio_clk", "base_uart3_clk",
+		      "base_uart2_clk", "base_uart1_clk",
+		      "base_uart0_clk", "base_ssp1_clk",
+		      "base_ssp0_clk",  "base_sdio_clk";
+};
+```
