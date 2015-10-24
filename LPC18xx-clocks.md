@@ -41,6 +41,70 @@ Digaram taken from the NXP LPC43XX User manual (UM10503)
 
 ## CCU - Clock Control Unit
 
-### CCU1
+### CCU1 branch clocks
+| Base clock      | Branch clock        | Description                          |
+|:----------------|:--------------------|:-------------------------------------|
+| BASE_APB3_CLK   | CLK_APB3_BUS        | |
+|                 | CLK_APB3_I2C1       | |
+|                 | CLK_APB3_DAC        | |
+|                 | CLK_APB3_ADC0       | |
+|                 | CLK_APB3_ADC1       | |
+|                 | CLK_APB3_CAN0       | |
+| BASE_APB1_CLK   | CLK_APB1_BUS        | |
+|                 | CLK_APB1_MOTOCONPWM | |
+|                 | CLK_APB1_I2C0       | |
+|                 | CLK_APB1_I2S        | |
+|                 | CLK_APB1_CAN1       | |
+| BASE_SPIFI_CLK  | CLK_SPIFI           | |
+| BASE_M3/M4_CLK  | CLK_M3/M4_BUS       | |
+|                 | CLK_M3/M4_SPIFI     | |
+|                 | CLK_M3/M4_GPIO      | |
+|                 | CLK_M3/M4_LCD       | |
+|                 | CLK_M3/M4_ETHETNET  | |
+|                 | CLK_M3/M4_USB0      | |
+|                 | CLK_M3/M4_EMC       | |
+|                 | CLK_M3/M4_SDIO      | |
+|                 | CLK_M3/M4_DMA       | |
+|                 | CLK_M3/M4_M3/M4CORE | |
+|                 | CLK_M3/M4_SCT       | |
+|                 | CLK_M3/M4_USB1      | |
+|                 | CLK_M3/M4_EMC_DIV   | |
+|                 | CLK_M3/M4_FLASHA    | |
+|                 | CLK_M3/M4_FLASHB    | |
+|                 | CLK_M3/M4_M0APP     | |
+|                 | CLK_M3/M4_ADCHS     | |
+|                 | CLK_M3/M4_EEPROM    | |
+|                 | CLK_M3/M4_WWDT      | |
+|                 | CLK_M3/M4_UART0     | |
+|                 | CLK_M3/M4_UART1     | |
+|                 | CLK_M3/M4_SSP0      | |
+|                 | CLK_M3/M4_TIMER0    | |
+|                 | CLK_M3/M4_TIMER1    | |
+|                 | CLK_M3/M4_SCU       | |
+|                 | CLK_M3/M4_CREG      | |
+|                 | CLK_M3/M4_RITIMER   | |
+|                 | CLK_M3/M4_UART2     | |
+|                 | CLK_M3/M4_UART3     | |
+|                 | CLK_M3/M4_TIMER2    | |
+|                 | CLK_M3/M4_TIMER3    | |
+|                 | CLK_M3/M4_SSP1      | |
+|                 | CLK_M3/M4_QEI       | |
+| BASE_PERIPH_CLK | CLK_PERIPH_BUS      | |
+|                 | CLK_PERIPH_CORE     | |
+|                 | CLK_PERIPH_SGPIO    | |
+| BASE_USB0_CLK   | CLK_USB0            | |
+| BASE_USB1_CLK   | CLK_USB1            | |
+| BASE_SPI_CLK    | CLK_SPI             | |
+| BASE_ADCHS_CLK  | CLK_ADCHS           | |
 
-### CCU2
+### CCU2 branch clocks
+| Base clock      | Branch clock        | Description                          |
+|:----------------|:--------------------|:-------------------------------------|
+| BASE_AUDIO_CLK  | CLK_AUDIO           | |
+| BASE_UART3_CLK  | CLK_APB2_UART3      | |
+| BASE_UART2_CLK  | CLK_APB2_UART2      | |
+| BASE_UART1_CLK  | CLK_APB0_UART1      | |
+| BASE_UART0_CLK  | CLK_APB0_UART0      | |
+| BASE_SSP1_CLK   | CLK_APB2_SSP1       | |
+| BASE_SSP0_CLK   | CLK_APB0_SSP0       | |
+| BASE_SDIO_CLK   | CLK_SDIO            | |
