@@ -1,5 +1,5 @@
 ## Overview
-The main clock system on LPC18xx/LPC43xx consist of 3 clock hardware blocks; CGU, CCU1 and CCU2.
+The main clock system on LPC18xx/LPC43xx consist of 3 clock hardware blocks; CGU, CCU1 and CCU2. There is also an additional clock control register in the CREG block that controls the 32 kHz oscillator and the clock for the RTC.
 
 ![LPC18xx CGU/CCU](https://raw.githubusercontent.com/wiki/manabian/linux-lpc/lpc18xx_clk_cgu_ccu.png)
 Digaram taken from the NXP LPC43XX User manual (UM10503)
