@@ -23,10 +23,10 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | i2c                | Accepted   | 4.3               | |
 | wwdt               | Accepted   | 4.3               | By Ariel D'Alessandro. |
 | sct-pwm            | Accepted   | 4.3               | By Ariel D'Alessandro. |
-| creg clk           | Posted     |                   | |
 | dts for 4.4 pull   | Accepted   | 4.4               | |
+| mma7455 iio accel  | Accepted   | 4.5               | |
+| creg clk           | Posted     |                   | |
 | eeprom             | Posted v2  |                   | By Ariel D'Alessandro. |
-| mma7455 iio accel  | Posted v3  |                   | |
 
 
 ##LPC18xx/43xx peripheral drivers
