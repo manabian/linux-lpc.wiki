@@ -1,6 +1,8 @@
 ##  Building
 Building uImage for a boot loader with no zImage support.
 ```
+make ARCH=arm lpc18xx_defconfig
+
 make ARCH=arm -j8 zImage dtbs
 
 cat arch/arm/boot/zImage arch/arm/boot/dts/lpc4357-ea4357-devkit.dtb > arch/arm/boot/zImage_dtb
