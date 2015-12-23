@@ -74,7 +74,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 Peripherals not in the table above are not a priority at this time.
 
 ##Mainline driver TODO
-* Properly fix unused clock disabling. Issues on USB0 and AMBA devices (CGU+CCU).
+* ~~Properly fix unused clock disabling. Issues on USB0 and AMBA devices (CGU+CCU).~~
 * Fix USB0PLL code in CGU and allow USB0 clock setup in Linux.
 * Add support for assigning parents and rates on internal CGU clocks (assigned clocks).
 * Revisit CCU clock table and try to split it per CCU unit.
