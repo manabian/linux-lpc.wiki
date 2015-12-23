@@ -24,9 +24,11 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | wwdt               | Accepted   | 4.3               | By Ariel D'Alessandro. |
 | sct-pwm            | Accepted   | 4.3               | By Ariel D'Alessandro. |
 | dts for 4.4 pull   | Accepted   | 4.4               | |
-| mma7455 iio accel  | Accepted   | 4.5               | |
+| mma7455 iio accel  | Accepted   | 4.5               | Chip on EA4357 board. |
+| eeprom             | Accepted   | 4.5               | By Ariel D'Alessandro. |
+| dts for 4.5 pull   | Accepted   | 4.5               | |
 | creg clk           | Posted     |                   | |
-| eeprom             | Posted v2  |                   | By Ariel D'Alessandro. |
+
 
 
 ##LPC18xx/43xx peripheral drivers
