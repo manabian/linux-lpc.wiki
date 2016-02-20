@@ -18,3 +18,7 @@ TFTP booting with uImage+ramdisk.
 set ipaddr 172.16.10.100; set serverip 172.16.10.6; set tftpserver 172.16.10.6;
 tftp uImage2.lpc; tftp 0x28d00000 ramdisk_lpc.gz; bootm 0x28000000
 ```
+
+## XIP kernel instructions
+Ezequiel Garcia over at Vanguardiasur has written en excellent guide for XIP on LPC18xx/43xx here:
+http://vanguardiasur.com.ar/how-to-prepare-and-boot-a-xip-linux-kernel-on-lpc43xx/
