@@ -27,7 +27,8 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | mma7455 iio accel  | Accepted   | 4.5               | Chip on EA4357 board. |
 | eeprom             | Accepted   | 4.?               | By Ariel D'Alessandro. |
 | dts for 4.5 pull   | Accepted   | 4.5               | |
-| creg clk           | Posted v2  |                   | |
+| creg clk           | Posted v4  |                   | |
+| pint irq           | Posted     |                   | |
 
 
 
@@ -65,8 +66,8 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | WWDT        | Done       |lpc1850-wwdt       | Watchdog driver by Ariel D'Alessandro.|
 | SCT         | Done       |lpc1850-sct-pwm    | PWM driver for SCT by Ariel D'Alessandro.|
 | EEPROM      | Done       |lpc1857-eeprom     | NVMEM driver by Ariel D'Alessandro.|
-| M0-core     |    ?       |?                  | remoteproc driver by Ariel D'Alessandro.|
-| ADC         |   WIP      |lpc1850-adc        | IIO driver by CIAA community.|
+| M0-core     |    ?       |?                  | remoteproc driver.|
+| ADC         |   WIP      |lpc1850-adc        | IIO driver.|
 | NAND        |Not started |?                  | Needs some glue code/DT?.|
 | DAC         |Not started |lpc1850-dac        | IIO driver.|
 
@@ -78,6 +79,7 @@ Peripherals not in the table above are not a priority at this time.
 * Fix USB0PLL code in CGU and allow USB0 clock setup in Linux.
 * Add support for assigning parents and rates on internal CGU clocks (assigned clocks).
 * Revisit CCU clock table and try to split it per CCU unit.
+* Fix the strange Ethernet bug
 
 ##EA4357 Development Kit
 Devices on EA4357 that either needs a driver or changes to work.
