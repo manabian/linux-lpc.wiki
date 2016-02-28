@@ -51,6 +51,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | SPIFI       |  Done      |lpc1773-spifi      | SPI-NOR driver for SPIFI.|
 | DMA MUX     |  Done      |lpc1850-dmamux     | DMA router driver.|
 | GPIO PINT   |  Done      |lpc1850-gpio-pint  | GPIO Pin Interrupt irqchip driver.|
+| ADC         |  Done      |lpc1850-adc        | IIO driver.|
 | USB0 OTG    |   OK       |generic-ehci       | Standard EHCI driver. |
 | USB1        |   OK       |generic-ehci       | Standard EHCI driver. |
 | SD/MMC      |   OK       |dw-mshc            | DesignWare SD/MMC. Has some issues. |
@@ -67,7 +68,6 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | SCT         | Done       |lpc1850-sct-pwm    | PWM driver for SCT by Ariel D'Alessandro.|
 | EEPROM      | Done       |lpc1857-eeprom     | NVMEM driver by Ariel D'Alessandro.|
 | M0-core     |    ?       |?                  | remoteproc driver.|
-| ADC         |   WIP      |lpc1850-adc        | IIO driver.|
 | NAND        |Not started |?                  | Needs some glue code/DT?.|
 | DAC         |Not started |lpc1850-dac        | IIO driver.|
 
