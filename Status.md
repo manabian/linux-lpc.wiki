@@ -70,7 +70,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | EEPROM      | Done       |lpc1857-eeprom     | NVMEM driver by Ariel D'Alessandro.|
 | M0-core     |    ?       |?                  | remoteproc driver.|
 | NAND        |Not started |?                  | Needs some glue code/DT?.|
-
+| ADCHS       |Not started |lpc4370-adchs      | IIO driver. Only on LPC4370.|
 
 Peripherals not in the table above are not a priority at this time.
 
