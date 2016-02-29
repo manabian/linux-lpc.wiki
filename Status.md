@@ -29,6 +29,8 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | dts for 4.5 pull   | Accepted   | 4.5               | |
 | creg clk           | Posted v4  |                   | |
 | pint irq           | Posted     |                   | |
+| adc                | Posted     |                   | |
+| dac                | Posted     |                   | |
 
 
 
