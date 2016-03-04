@@ -27,7 +27,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | mma7455 iio accel  | Accepted   | 4.5               | Chip on EA4357 board. |
 | eeprom             | Accepted   | 4.?               | By Ariel D'Alessandro. |
 | dts for 4.5 pull   | Accepted   | 4.5               | |
-| creg clk           | Posted v4  |                   | |
+| creg clk           | Accepted   | 4.6               | |
 | pint irq           | Posted     |                   | |
 | adc                | Posted     |                   | |
 | dac                | Posted     |                   | |
