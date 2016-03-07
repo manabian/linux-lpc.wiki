@@ -26,7 +26,7 @@ Blog post on Zynq: http://henryomd.blogspot.no/2015/02/zynq-amp-linux-on-cpu0-an
 It is probably worth to attempt to port OpenAMP to LPC43xx and maybe integrate it with LPCOpen.
 
 ## Further work
-* Setup a simple development environment for bare metal Cortex-M0
+* Setup a simple development environment for bare metal Cortex-M0 firmware
 * Test kernel driver with developed firmware
 * Test rpmsg (communication between M4 and M0)
 * Implement a virtio device on M0
