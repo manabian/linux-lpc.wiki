@@ -4,7 +4,9 @@ One thing that sets the NXP LPC43xx series apart from other Cortex-M based micro
 Linux can support these extra cores with the remoteproc (remote processor) framework.
 
 ## Hardware
-TODO: add description and block diagram
+The connection between the M4 and the M0 cores are pretty simple on LPC43xx. The TXEV signal from the M4 core is connected to the interrupt controller (nvic) on each M0 core through a latch with a reset. To signal the M0 cores the M4 raises its TXEV signal by executing the SEV (send event) instruction. To support signalling from the M0 cores the TXEV signals are connected to the M4 nvic. Note that the each TXEV from the M0 are connected to a different M4 nvic interrupt. These lines are also latched. Reset of a latched TXEV signal is done by writing to a dedicated register in CREG.
+
+TODO: block diagram
 
 ## Driver
 The driver for LPC43xx remote processors is called lpc43xx_remoteproc.c and be found here:
