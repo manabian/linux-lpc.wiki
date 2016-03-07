@@ -66,11 +66,11 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | Boot ROM    | Started    |lpc1857-boot-rom   | Firmware driver for ROM API; IAP, OTP, etc. |
 | Flash       | Started    |lpc1857-flash      | MTD driver. Needs above firmware driver. |
 | I2S         | Started    |lpc1850-i2s        | ASoC driver. |
+| M0-core     | Started    |lpc4350-rproc      | remoteproc driver for M0 cores.|
 | MC PWM      | Done?      |lpc3220-motor-pwm  | See https://patchwork.kernel.org/patch/1741221/. |
 | WWDT        | Done       |lpc1850-wwdt       | Watchdog driver by Ariel D'Alessandro.|
 | SCT         | Done       |lpc1850-sct-pwm    | PWM driver for SCT by Ariel D'Alessandro.|
 | EEPROM      | Done       |lpc1857-eeprom     | NVMEM driver by Ariel D'Alessandro.|
-| M0-core     |    ?       |?                  | remoteproc driver.|
 | NAND        | Done       | onfi,nand ?       | Needs some DT bindings.|
 | ADCHS       |Not started |lpc4370-adchs      | IIO driver. Only on LPC4370.|
 
