@@ -28,9 +28,9 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | dts for 4.5 pull   | Accepted   | 4.5               | |
 | eeprom             | Accepted   | 4.6               | By Ariel D'Alessandro. |
 | creg clk           | Accepted   | 4.6               | |
+| adc                | Accepted   | 4.7               | |
+| dac                | Accepted   | 4.7               | |
 | pint irq           | Posted     |                   | |
-| adc                | Posted v2  |                   | |
-| dac                | Posted v2  |                   | |
 
 
 
