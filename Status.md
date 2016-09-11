@@ -31,6 +31,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | adc                | Accepted   | 4.7               | |
 | dac                | Accepted   | 4.7               | |
 | dts for 4.7 pull   | Accepted   | 4.7               | |
+| dts for 4.9 pull   | Posted     |                   | |
 | pint irq           | Posted v2  |                   | |
 
 
@@ -64,7 +65,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | GPDMA       |   OK       |pl080              | ARM PL080 driver works.|
 | LCD         |   OK       |pl111              | Should be supported by amba-clcd. Untested. |
 | GPIO GRP INT| Started    |lpc1850-grp-int    | Work on irqchip in progress.|
-| Boot ROM    | Started    |lpc1857-boot-rom   | Firmware driver for ROM API; IAP, OTP, etc. |
+| Boot ROM    | Started    |lpc1850-boot-rom   | Firmware driver for ROM API; IAP, OTP, etc. |
 | Flash       | Started    |lpc1857-flash      | MTD driver. Needs above firmware driver. |
 | I2S         | Started    |lpc1850-i2s        | ASoC driver. |
 | M0-core     | Started    |lpc4350-rproc      | remoteproc driver for M0 cores.|
@@ -72,6 +73,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | WWDT        | Done       |lpc1850-wwdt       | Watchdog driver by Ariel D'Alessandro.|
 | SCT         | Done       |lpc1850-sct-pwm    | PWM driver for SCT by Ariel D'Alessandro.|
 | EEPROM      | Done       |lpc1857-eeprom     | NVMEM driver by Ariel D'Alessandro.|
+| OTP         | Done       |lpc1850-otp        | NVMEM driver.|
 | NAND        | Done       | onfi,nand ?       | Needs some DT bindings.|
 | ADCHS       |Not started |lpc4370-adchs      | IIO driver. Only on LPC4370.|
 
