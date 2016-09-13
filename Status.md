@@ -33,6 +33,7 @@ Tracks the progress of driver upstreaming for the NXP LPC18xx/43xx platform.
 | dts for 4.7 pull   | Accepted   | 4.7               | |
 | dts for 4.9 pull   | Accepted   | 4.9               | |
 | otp                | Posted     |                   | |
+| boot rom           | Posted     |                   | |
 | pint irq           | Posted v2  |                   | |
 
 
